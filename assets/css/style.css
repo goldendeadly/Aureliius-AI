@@ -167,7 +167,7 @@ ul { list-style: none; }
 .nav-logo-text {
   display: inline;
 }
-.logo-accent { color: var(--blue-bright); }
+.logo-accent { display: none; }
 
 .nav-links {
   display: flex;
