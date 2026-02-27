@@ -52,7 +52,7 @@ Aureliius is an AI Architecture & Operating Systems company. We help businesses 
 
 ## Products Referenced
 
-- **AureliusAS™** — The Kernel
+- **AureliisAS™** — The Kernel
 - **InfiniteAS™** — Enterprise Execution Overlay
 - **AIAS™** — AI Decision Intelligence Engine
 - **AureliiSS™** — Signal Stack / Content Engine
